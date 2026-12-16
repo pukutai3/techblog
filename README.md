@@ -1,6 +1,6 @@
-# pukutaiのものづくりブログ
+# pukutai tech blog
 
-[ブログを開く](https://pukutai3.github.io/pukutai-monozukuri-blog/) ・ [RSS](https://pukutai3.github.io/pukutai-monozukuri-blog/index.xml)
+[ブログを開く](https://pukutai3.github.io/techblog/) ・ [RSS](https://pukutai3.github.io/techblog/index.xml)
 
 Hugo と GitHub Pages で運営しています。GitHub Pages には main ブランチの `docs/` を配信します。
 

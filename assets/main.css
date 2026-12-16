@@ -35,10 +35,10 @@ main{display:flex;flex-direction:column;flex:1;min-width:0}
 .copy{min-width:0;padding-left:3%}
 .kicker{font:700 clamp(12px,1.1vw,16px)/1.4 var(--mono);letter-spacing:.13em;gap:14px;color:var(--blue)}
 .kicker i{width:42px;height:2px;background:currentColor}
-.intro h1{margin:.39em 0 .48em -0.045em;font-size:clamp(38px,5.55vw,86px);line-height:1.27;font-weight:900;letter-spacing:-.04em;line-break:strict;text-wrap:balance;font-family:"Helvetica Neue",Arial,"Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+.intro h1{margin:.26em 0 .43em -0.045em;font-size:clamp(42px,8.1vw,125px);line-height:1.03;font-weight:900;letter-spacing:-.04em;line-break:strict;text-wrap:balance;font-family:"Helvetica Neue",Arial,"Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
 .intro h1 span{display:block;overflow-wrap:anywhere}
-.intro h1 span:first-child{font-size:1.09em}
-.intro h1 span:last-child{color:var(--blue);font-size:.91em;letter-spacing:-.055em;line-height:1.48}
+.intro h1 span:first-child{font-size:1em}
+.intro h1 span:last-child{color:var(--blue);font-size:1em;letter-spacing:-.055em;line-height:1.07}
 .ready{gap:12px;margin:0;letter-spacing:.04em;font-size:clamp(16px,1.33vw,20px);font-weight:600;color:var(--mute);line-height:1.75}
 .ready span{width:9px;height:9px;border-radius:50%;background:var(--blue)}
 .diagram{display:grid;align-items:center;justify-items:center}
@@ -69,7 +69,7 @@ article :is(td,th){text-align:left;border:1px solid var(--rule);padding:.4em .8e
   nav{gap:16px;font-size:13px}
   .intro{grid-template-columns:1fr;align-content:center;gap:18px;padding:clamp(34px,6vh,64px) 0 24px}
   .copy{padding-left:2%}
-  .intro h1{font-size:clamp(36px,11vw,62px);margin:.3em 0 .4em}
+  .intro h1{font-size:clamp(42px,15vw,86px);margin:.3em 0 .4em}
   .kicker{font-size:11px;gap:10px}
   .kicker i{width:29px}
   .ready{font-size:16px}

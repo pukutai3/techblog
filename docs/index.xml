@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>pukutaiのものづくりブログ</title>
-  <link>https://pukutai3.github.io/pukutai-monozukuri-blog/</link>
+  <title>pukutai tech blog</title>
+  <link>https://pukutai3.github.io/techblog/</link>
   <description>二足歩行ロボットの競技、ROBO-ONEの個人技術ブログです。</description>
   <language>ja</language>
-  <atom:link href="https://pukutai3.github.io/pukutai-monozukuri-blog/index.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pukutai3.github.io/techblog/index.xml" rel="self" type="application/rss+xml" />
 </channel>
 </rss>
