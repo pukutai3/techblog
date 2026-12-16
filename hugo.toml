@@ -13,7 +13,6 @@ contentDir = "published"
   home = ["HTML", "RSS"]
   section = ["HTML"]
 [params]
-  titleLine1 = "pukutai"
-  titleLine2 = "tech blog"
   description = "二足歩行ロボットの競技、ROBO-ONEの個人技術ブログです。"
+  tagline = "ROBO-ONEと二足歩行ロボットの製作記録。"
   repo = "https://github.com/pukutai3/techblog"

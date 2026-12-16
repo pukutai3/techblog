@@ -2,6 +2,7 @@
 /.cache/
 /resources/
 /public/
+/graphify-out/
 /content/
 /drafts/
 /private/

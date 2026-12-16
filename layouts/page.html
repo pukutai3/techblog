@@ -1,8 +1,13 @@
 {{ define "main" }}
-<article>
-  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
-  <h1>{{ .Title }}</h1>
+<div class="reading">
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{- if eq .Section "posts" }}<div class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+      {{ with .Params.category }}<a href="{{ site.Home.RelPermalink }}?category={{ . }}#entries">{{ . }}</a>{{ end }}
+    </div>{{ end }}
+  </header>
+  {{- with .Params.cover }}<img class="cover" src="{{ . | relURL }}" alt="">{{ end }}
   {{ .Content }}
-  <a class="back" href="{{ .Site.Home.RelPermalink }}">← ホームに戻る</a>
-</article>
+  <a class="back" href="{{ .Site.Home.RelPermalink }}#entries">← 記事一覧へ</a>
+</div>
 {{ end }}

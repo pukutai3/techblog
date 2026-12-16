@@ -1,0 +1,50 @@
+[
+  {
+    "name": "blue-frame",
+    "alt": "青と白の装甲を付けた二足歩行ロボット",
+    "xy": "50% 9%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1660960154572197888/photo/1"
+  },
+  {
+    "name": "aluminum-link",
+    "alt": "ベアリングを組み込んだアルミ製の脚リンク",
+    "xy": "53% 56%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1814593754650538171/photo/3"
+  },
+  {
+    "name": "turquoise",
+    "alt": "黒い腕を広げた水色の機体",
+    "xy": "50% 46%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1898711718316143057/photo/1"
+  },
+  {
+    "name": "quadruped",
+    "alt": "左右に傾斜した青い側面と黒い天板を持つ四足ロボットの胴体",
+    "xy": "50% 56%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1382997978156175360/photo/1"
+  },
+  {
+    "name": "orange",
+    "alt": "オレンジ色の胴体と青い脚の機体",
+    "xy": "50% 15%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1267482441486225411/photo/2"
+  },
+  {
+    "name": "gears",
+    "alt": "青いケースに収めた歯車",
+    "xy": "40% 48%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1335595719990730752/photo/1"
+  },
+  {
+    "name": "staccato-2p",
+    "alt": "片腕を長く伸ばしたスタッカート（2Pカラー）",
+    "xy": "50% 20%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1635066365634805761/photo/2"
+  },
+  {
+    "name": "blue-led",
+    "alt": "箱形の頭部の中央に青い光が点灯した機体",
+    "xy": "50% 1%",
+    "source": "https://x.com/RC_pukupukutaiy/status/1214160009946259456/photo/1"
+  }
+]

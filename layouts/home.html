@@ -1,12 +1,11 @@
 {{ define "main" }}
-{{ $posts := where .Site.RegularPages "Section" "posts" }}
-<section class="intro{{ if $posts }} compact{{ end }}">
-  <div class="copy">
-    <div class="kicker" lang="en"><i></i>BIPED ROBOTICS</div>
-    <h1 aria-label="{{ .Site.Title }}"><span>{{ .Site.Params.titleLine1 }}</span> <span>{{ .Site.Params.titleLine2 }}</span></h1>
-    {{ if not $posts }}<p class="ready"><span aria-hidden="true"></span>最初の記事を準備中です。</p>{{ end }}
-  </div>
-  <div class="diagram"><img src="{{ "robot.svg" | relURL }}" alt="青い二足歩行ロボットのイラスト" width="560" height="540"></div>
-</section>
-{{ if $posts }}<section class="archive"><h2>記事一覧</h2>{{ partial "posts.html" $posts }}</section>{{ end }}
+{{ $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+<h1 class="sr-only">{{ .Site.Title }}</h1>
+<div class="headrow"><h2 id="list-title">新着記事</h2><a id="clear" hidden href="{{ .Site.Home.RelPermalink }}#entries">すべて表示</a></div>
+<p id="result" role="status" hidden></p>
+<div id="listing">{{ partial "posts.html" $posts }}</div>
+{{ if not $posts }}
+<div class="empty" id="empty"><img src="{{ "robot.svg" | relURL }}" width="165" height="160" alt=""><div><h3>最初の記事を準備中です。</h3><p>ブログについては <a href="{{ "about/" | relURL }}">About</a> をご覧ください。</p></div></div>
+{{ end }}
+{{ with .Site.GetPage "/about" }}<div id="about-hit" hidden data-text="{{ .Plain }}"><h3><a href="{{ .RelPermalink }}">About</a></h3><p>{{ .Description }}</p></div>{{ end }}
 {{ end }}

@@ -1,5 +1,12 @@
-<ul class="entries">
-{{ range .ByDate.Reverse }}
-  <li><a href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time><span>{{ .Title }}</span><span aria-hidden="true">→</span></a></li>
+{{ range . }}
+<article class="entry" data-month="{{ .Date.Format "2006-01" }}" data-cat="{{ .Params.category | default "その他" }}" data-text="{{ .Plain }}">
+  <a href="{{ .RelPermalink }}" class="thumb" tabindex="-1" aria-hidden="true"><img src="{{ with .Params.cover }}{{ . | relURL }}{{ else }}{{ "robot.svg" | relURL }}{{ end }}" alt="" width="210" height="210"></a>
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <div class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+      {{ with .Params.category }}<a href="{{ site.Home.RelPermalink }}?category={{ . }}#entries">{{ . }}</a>{{ end }}
+    </div>
+    <p class="snippet">{{ .Summary | plainify | htmlUnescape }}</p>
+  </div>
+</article>
 {{ end }}
-</ul>

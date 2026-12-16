@@ -6,9 +6,9 @@
   <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
   {{ if eq .Kind "404" }}<meta name="robots" content="noindex">{{ else }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-  <meta name="theme-color" content="#f9fbff">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "posts") }}article{{ else }}website{{ end }}">
   <meta property="og:site_name" content="{{ .Site.Title }}">
 {{ if ne .Kind "404" }}<meta property="og:url" content="{{ .Permalink }}">{{ end }}
   <link rel="icon" type="image/svg+xml" href="{{ "mark.svg" | relURL }}">
@@ -16,20 +16,30 @@
 {{ $css := resources.Get "main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
-<body>
-<a class="skip" href="#main">本文に移動</a>
-<header class="line">
-  <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }} ホーム">
-    <img src="{{ "mark.svg" | relURL }}" alt="" width="42" height="42">
-    <span>ROBO-ONE <b>／</b> TECH BLOG</span>
-  </a>
-  <nav aria-label="外部リンクと購読">
-{{ with .Site.Params.social }}<a href="{{ . }}" aria-label="Xのプロフィール"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h5.45l4.68 6.36L18.75 3h2.1l-6.79 7.68L21.5 21h-5.43l-5.03-6.91L4.94 21h-2.1l7.24-8.23zm3.01 1.5 10.8 15h1.74l-10.86-15z" fill-rule="evenodd"/></svg></a>{{ end }}
-    <a href="{{ .Site.Params.repo }}" class="repo">GitHub<svg aria-hidden="true" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.65" d="M3 13 13 3M4 3h9v9"/></svg></a>
-    <a href="{{ "index.xml" | relURL }}" title="RSSフィード"><svg aria-hidden="true" viewBox="0 0 20 20"><circle fill="currentColor" cx="4" cy="16" r="2"/><path d="M2 9a9 9 0 0 1 9 9M2 3a15 15 0 0 1 15 15" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>RSS</a>
-  </nav>
+<body id="top">
+{{- $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{- $about := .Site.GetPage "/about" }}
+<a class="skip" href="#entries">本文へ移動</a>
+<header class="masthead">
+  <div class="headcopy">
+    <a class="brand" href="{{ .Site.Home.RelPermalink }}"><img src="{{ "mark.svg" | relURL }}" width="34" height="34" alt="">{{ .Site.Title }}</a>
+    <p>{{ .Site.Params.tagline }}</p>
+  </div>
+  <div class="strip">
+    {{ partial "header-photos.html" . }}
+    <nav aria-label="メインメニュー">
+      <a href="{{ .Site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>TOP</a>
+      {{ with $about }}<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>About</a>{{ end }}
+      <a class="feed" href="{{ "index.xml" | relURL }}" aria-label="RSSフィード"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="16" r="2.3" fill="currentColor"/><path d="M2 9a9 9 0 0 1 9 9M2 3a15 15 0 0 1 15 15" stroke="currentColor" stroke-width="2.3" fill="none"/></svg>RSS</a>
+    </nav>
+  </div>
 </header>
-<main id="main">{{ block "main" . }}{{ end }}</main>
-<footer class="line"><span>ROBO-ONE に関する個人の技術ブログです。</span><span class="credit">© {{ now.Year }} pukutai3</span></footer>
+<div class="columns">
+  <main id="entries" tabindex="-1">{{ block "main" . }}{{ end }}</main>
+  {{ partial "sidebar.html" (dict "root" . "posts" $posts) }}
+</div>
+<footer><small>© {{ now.Year }} pukutai3</small><a href="#top">ページの先頭へ ↑</a></footer>
+{{ $app := resources.Get "filter.js" | minify | fingerprint }}
+<script src="{{ $app.RelPermalink }}" defer></script>
 </body>
 </html>
