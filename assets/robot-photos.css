@@ -1,0 +1,16 @@
+.reading h2{clear:both;border-top:1px solid var(--line);padding-top:24px;scroll-margin-top:8px}
+.reading h2:first-of-type{border:0;padding-top:0}
+.robot-photo{margin:18px 0 22px}
+.robot-photo img{display:block;margin:auto;width:100%;height:auto}
+.robot-photo figcaption{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.65;text-align:center}
+.robot-photo figcaption p{margin:0;line-height:inherit}
+.robot-photo figcaption a{display:block}
+.robot-photo.portrait{float:right;width:40%;max-width:260px;margin:5px 0 24px 26px}
+.robot-photo.wide{max-width:580px;margin-inline:auto}
+.reading ul{display:flow-root}
+.reading li+li{margin-top:8px}
+.reading p:has(a[href="#flat"]) a{display:inline-block;padding-block:3px}
+@media(max-width:560px){
+  .robot-photo.portrait{float:none;margin:18px auto;width:80%}
+  .reading h2{font-size:18px;line-height:1.6}
+}
