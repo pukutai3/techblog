@@ -1,0 +1,115 @@
+<svg viewBox="0 0 560 540" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none">
+  <defs>
+    <pattern id="grid" x="16" y="6" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#c4d8f3" stroke-width="1.2"/>
+    </pattern>
+    <g id="bolt" stroke="#122f58" stroke-width="2">
+      <circle r="4.3" fill="#f7fbff"/><path d="m-2 1 4-2"/>
+    </g>
+    <g id="joint">
+      <circle r="26" fill="#133265"/>
+      <circle r="20" fill="#dfedff"/>
+      <circle r="13.5" fill="#fff"/>
+      <path d="M-5-3 0-6l5 3v6L0 6l-5-3Z" fill="#498afb"/>
+    </g>
+    <g id="foot" stroke-linejoin="round">
+      <path d="M-58 5 24-16l48 13v18L-8 34l-50-11Z" fill="#132e57"/>
+      <path d="m-58-5 80-18L72-9v17L-8 27l-50-11Z" fill="#1656d5"/>
+      <path d="M-58-5-8 8v19l-50-11Z" fill="#609aff"/>
+      <path d="m-58-5 23-12 51-12L72-9-8 9Z" fill="#b5d5ff"/>
+      <path d="M-22-31 14-40l33 10v22L10 2l-32-9Z" fill="#e3efff"/>
+      <path d="M10 2v-22l37-10v22Z" fill="#72a6f3"/>
+      <path d="m-22-31 32 11M-45 6l23 6M2 15l57-13" stroke-width="2.2"/>
+    </g>
+    <g id="cross" stroke="#437ec9" stroke-width="1.5"><path d="M-7 0H7M0-7V7"/></g>
+  </defs>
+  <path fill="url(#grid)" d="M40 30h480v480H40z"/>
+  <g stroke="#8cb2e8" stroke-width="1.3">
+    <path d="M18 270h524M280 8v522M18 102h282M20 438h519" stroke-dasharray="7 6"/>
+    <circle cx="280" cy="270" r="206" stroke-dasharray="4 6"/>
+    <path d="M35 396h18m-9-12v-84m-6 6 6-6 6 6m-12 72 6 6 6-6M35 288h45M44 300v-12M44 385v11M404 83h82m-10-7 10 7-10 7"/>
+    <path d="M94 111a77 77 0 0 0-26 46M90 98a93 93 0 0 0-36 60" stroke-width="2"/>
+  </g>
+  <use xlink:href="#cross" x="40" y="30"/><use xlink:href="#cross" x="520" y="30"/>
+  <use xlink:href="#cross" x="40" y="510"/><use xlink:href="#cross" x="520" y="510"/>
+  <path fill="#ccdef7" d="m61 459 132-39 282 26-127 50-185-12Z"/>
+  <g stroke="#102d56" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back leg -->
+    <use xlink:href="#foot" transform="translate(178 434)"/>
+    <path fill="#3d7fe9" d="m156 332 40-9 33 13-12 63-32 11-31-10Z"/>
+    <path fill="#e7f2ff" d="m154 339 32 10-1 61-31-10Z"/>
+    <path fill="#163465" d="m196 353 19-5-6 42-14 5Z"/>
+    <path fill="#94c1ff" d="m149 317 31-46 71 22-33 51-47-2Z"/>
+    <path fill="#fff" d="m146 315 33-49 32 13-31 53-33 10Z"/>
+    <path fill="#194dba" d="m152 318 22-32 20 5-19 35Z"/>
+    <path fill="#225cd0" d="M143 311h32l18 14v32l-39-3-13-10Z"/>
+    <use xlink:href="#joint" transform="translate(196 335) scale(.88)"/>
+    <use xlink:href="#bolt" x="169" y="391"/>
+    <!-- Waist -->
+    <path fill="#102d56" d="M197 219h114v65H197z"/>
+    <path fill="#1a5ddd" d="m171 249 46-16 116 16 8 38-37 21-128-23Z"/>
+    <path fill="#9bc5ff" d="m171 249 124 19 38-19-119-14Z"/>
+    <path fill="#fff" d="m194 253 78 12-5 29-70-12Z"/>
+    <path fill="#133b90" d="m295 268 38-19 8 38-37 21Z"/>
+    <use xlink:href="#bolt" x="206" y="269"/><use xlink:href="#bolt" x="254" y="277"/>
+    <!-- Front leg -->
+    <use xlink:href="#foot" transform="translate(333 457) scale(1.12)"/>
+    <path fill="#1751c1" d="m271 295 39-11 29 12 31 52-49 32-33-10-28-63Z"/>
+    <path fill="#fafdff" d="m260 295 41 10 19 45-39 9-22-38Z"/>
+    <path d="m314 311 12-6 21 34-15 7" fill="#639ef5"/>
+    <path fill="#2270f1" d="m272 350 47 9 50-12-6 68-34 17-53-12Z"/>
+    <path d="m319 359 50-12-6 68-34 17Z" fill="#1041a3"/>
+    <path d="m270 370 41 8 3 37-40-6Z" fill="#fff"/>
+    <path d="m281 386 21 4m-20 5 20 4" stroke-width="2.7"/>
+    <path d="m266 337 35 7 20 16-13 17-39-7-10-11Z" fill="#75adff"/>
+    <use xlink:href="#joint" transform="translate(340 358)"/>
+    <use xlink:href="#bolt" x="347" y="405"/>
+    <!-- Far arm -->
+    <path d="M128 148 179 139l32 31-37 84-54-10-19-24Z" fill="#193d73"/>
+    <path d="m108 159 34-17 44 11-15 49-41 12-40-13Z" fill="#1459de"/>
+    <path d="m108 159 40 11 38-17-44-11Z" fill="#8cc2ff"/>
+    <path d="M105 177 92 199l31 8 8-24Z" fill="#f2f8ff"/>
+    <path d="m89 235 38-7 20 16-9 51-23 14-36-9-4-20Z" fill="#337afa"/>
+    <path d="m89 235 35 9-9 65-36-9-4-20Z" fill="#e9f3ff"/>
+    <path d="m87 268 19 5-3 15-19-5Z" fill="#1456db"/>
+    <path d="m81 299-7 16 11 16 11-1-4-15 13 3-2 14 12 5 14-15-2-20-12 7Z" fill="#203e70"/>
+    <use xlink:href="#joint" transform="translate(130 225) scale(.76)"/>
+    <!-- Neck and chest -->
+    <path d="M213 114h75v49h-75z" fill="#254774"/>
+    <path d="m162 159 69-23 109 17 1 64-42 30-112-18-29-25Z" fill="#1d60dc"/>
+    <path fill="#a5caff" d="m162 159 66-23 112 17-54 24Z"/>
+    <path d="m286 177 54-24 1 64-42 30Z" fill="#133f9a"/>
+    <path d="M162 159l124 18 13 70-112-18-29-25Z" fill="#1966f0"/>
+    <path d="m162 159 124 18-10 21-93-14Z" fill="#438eff" stroke="none"/>
+    <path d="m159 190 29 23 76 11 28-14 7 37-112-18-29-25Z" fill="#eaf4ff"/>
+    <path d="m248 185-41 6 42 17" stroke="#fff" stroke-width="5"/>
+    <use xlink:href="#bolt" x="172" y="175"/><use xlink:href="#bolt" x="274" y="190"/>
+    <path d="m212 220 28 4" stroke-width="4"/>
+    <!-- Helmet -->
+    <path d="m178 91 18-26 78-11 36 22-1 47-22 24-69 5-37-15Z" fill="#1756cc"/>
+    <path d="m178 91 18-26 78-11 36 22-46 13Z" fill="#95c1ff"/>
+    <path d="m178 91 86-2 18 19-3 34-16 13-68-9-18-19Z" fill="#fbfdff"/>
+    <path d="m180 95 74-1 15 14-2 23-12 7-61-6-16-11Z" fill="#102d56"/>
+    <path d="m195 107-1 10m38-9-1 11" stroke-width="8" stroke="#81ecff"/>
+    <path d="m212 65 21 11 30-3" stroke="#f3f8ff" stroke-width="4"/>
+    <use xlink:href="#joint" transform="translate(296 114) scale(.76 .86)"/>
+    <path d="M322 105V76" stroke-width="5"/>
+    <circle cx="322" cy="71" r="5" fill="#398afe"/>
+    <!-- Raised arm and open gripper -->
+    <path d="m329 161 33-6 24 13 23 57-29 22-47-19Z" fill="#17386f"/>
+    <path d="m314 170 33-18 41 9 17 48-35 17-52-14Z" fill="#124cc1"/>
+    <path d="m314 170 48 9 26-18-41-9Z" fill="#a1cbff"/>
+    <path d="m314 170 48 9 8 47-52-14Z" fill="#3079f6"/>
+    <path d="m320 193 45 8 5 25-52-14Z" fill="#f1f7ff"/>
+    <path d="m368 213 35-15 31 9 4 33-24 15-37-10Z" fill="#e3f0ff"/>
+    <path d="m422 172-16-30-2-27 12-4 10 25 13 1 4-35 14-1 3 35 19-27 11 8-16 35-17 22Z" fill="#f8fcff"/>
+    <path d="m415 152 23-9 32 13-10 27-36 4Z" fill="#183565"/>
+    <path d="m416 163 17-7 41 13-7 46-25 26-33-7-10-24Z" fill="#1656ce"/>
+    <path d="m416 163 40 12 18-6-41-13Z" fill="#a8ceff"/>
+    <path d="m416 163 40 12-11 42-9 14-37-21Z" fill="#4f94ff"/>
+    <path d="m417 176 29 9-6 21-30-10Z" fill="#fff"/>
+    <use xlink:href="#joint" transform="translate(414 233) scale(.94)"/>
+    <use xlink:href="#bolt" x="335" y="186"/>
+    <path d="M487 88l12-17m1 29 18-8m-43-12 2-17" stroke="#1963ee" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+baseURL = "https://pukutai3.github.io/pukutai-monozukuri-blog/"
+title = "pukutaiのものづくりブログ"
+locale = "ja-JP"
+defaultContentLanguage = "ja"
+timeZone = "Asia/Tokyo"
+hasCJKLanguage = true
+disableKinds = ["taxonomy", "term"]
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+contentDir = "published"
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML"]
+[params]
+  titleLine1 = "pukutaiの"
+  titleLine2 = "ものづくりブログ"
+  description = "二足歩行ロボットの競技、ROBO-ONEの個人技術ブログです。"
+  repo = "https://github.com/pukutai3/pukutai-monozukuri-blog"

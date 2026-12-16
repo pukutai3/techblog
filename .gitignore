@@ -1,0 +1,16 @@
+/.hugo_build.lock
+/.cache/
+/resources/
+/public/
+/content/
+/drafts/
+/private/
+/node_modules/
+.env*
+*.tmp
+*.log
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
