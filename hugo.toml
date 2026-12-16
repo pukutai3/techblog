@@ -15,4 +15,4 @@ contentDir = "published"
 [params]
   description = "二足歩行ロボットの競技、ROBO-ONEの個人技術ブログです。"
   tagline = "ROBO-ONEと二足歩行ロボットの製作記録。"
-  repo = "https://github.com/pukutai3/techblog"
+  githubProfile = "https://github.com/pukutai3"
