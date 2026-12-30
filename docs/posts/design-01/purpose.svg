@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" role="img" aria-labelledby="purpose-title purpose-desc">
+<title id="purpose-title">大会に出るときの目的と目標</title>
+  <desc id="purpose-desc">大会に出る場合の三つの例。勝負を楽しみたいなら次の大会で一勝する。技が通用するか知りたいなら自分の技で得点する。仲間と交流したいなら会場で製作の工夫を教え合う。</desc>
+<style>text{font-family:"Yu Gothic",Meiryo,sans-serif;font-size:25px;fill:#383838}.head{font-weight:700;fill:#383838}</style>
+<rect width="560" height="330" fill="#FFFFFF"/>
+
+<path d="M0 3H560M0 327H560" stroke="#383838" stroke-width="2.5"/>
+<path d="M275 4V326M0 148H560M0 238H560" stroke="#383838" stroke-width="1.6"/>
+<path d="M0 59H275" stroke="#62BDE3" stroke-width="5"/>
+<path d="M275 59H560" stroke="#EB791C" stroke-width="5"/>
+<text class="head" x="14" y="41">目的</text>
+<text class="head" x="292" y="41">目標</text>
+<text x="14" y="112">勝負を楽しみたい</text>
+<text x="292" y="112">次の大会で一勝する</text>
+<text x="14" y="186">技が通用するか<tspan x="14" dy="32">知りたい</tspan></text>
+<text x="292" y="201">自分の技で得点する</text>
+<text x="14" y="291">仲間と交流したい</text>
+<text x="292" y="275">会場で製作の工夫を<tspan x="292" dy="32">教え合う</tspan></text>
+
+</svg>

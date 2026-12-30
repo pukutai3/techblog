@@ -6,5 +6,12 @@
   <description>二足歩行ロボットの競技、ROBO-ONEの個人技術ブログです。</description>
   <language>ja</language>
   <atom:link href="https://pukutai3.github.io/techblog/index.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>二足歩行ロボットを設計するとき、何から決めるか　その1　作る目的と目標</title>
+    <link>https://pukutai3.github.io/techblog/posts/design-01/</link>
+    <guid>https://pukutai3.github.io/techblog/posts/design-01/</guid>
+    <pubDate>Wed, 30 Dec 2026 13:20:11 &#43;0900</pubDate>
+    <description>同じ大会に出る場合でも、目標は人それぞれです。自分の目的と目標を一行ずつ書いてみましょう。</description>
+  </item>
 </channel>
 </rss>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="236" viewBox="0 0 560 236" role="img" aria-labelledby="opening-title opening-desc">
+<title id="opening-title">大会で優勝しても、試したかった案が残る</title>
+  <desc id="opening-desc">左は優勝杯、右は組み立てが間に合わなかった部品の模式図。</desc>
+<style>text{font-family:"Yu Gothic",Meiryo,sans-serif;font-size:25px;fill:#383838}.head{font-weight:700;fill:#383838}</style>
+<rect width="560" height="236" fill="#FFFFFF"/>
+
+<g text-anchor="middle" class="labels">
+<text class="head" x="140" y="33">大会で優勝</text>
+<text class="head" x="420" y="33">新しい技は試せず</text>
+</g>
+<path d="M280 4V233" stroke="#383838" stroke-width="1.5"/>
+<path d="M0 51H280" stroke="#62BDE3" stroke-width="4"/>
+<path d="M280 51H560" stroke="#EB791C" stroke-width="4"/>
+<g fill="none" stroke="#383838" stroke-width="2.6" stroke-linejoin="round">
+<path d="M83 79H197V86H83ZM88 86Q92 142 132 157H148Q188 142 192 86M130 157V164H150V157M135 164V181L116 190V195H164V190L145 181V164M103 195H177V214H103ZM116 190H164"/>
+<path d="M88 92H63Q62 136 113 146M89 99H71Q74 125 103 135M192 92H217Q218 136 167 146M191 99H209Q206 125 177 135"/>
+<rect x="315" y="91" width="129" height="50" rx="25"/>
+<circle cx="340" cy="116" r="12"/><circle cx="419" cy="116" r="12"/>
+<path d="M474 88H490V96H520L526 102V130L520 136H490V144H474ZM490 96V136M520 96V136"/>
+<path d="M334 173H350V181H444L448 185V201L444 205H350V213H334ZM350 181V205M444 181V205"/>
+<circle cx="499" cy="193" r="24"/><circle cx="499" cy="193" r="12"/>
+</g>
+<path d="M140 65V226M303 116H537M340 79V153M419 79V153M321 193H538M499 159V227" stroke="#62BDE3" stroke-width="2" stroke-dasharray="16 4 3 4"/>
+
+</svg>
